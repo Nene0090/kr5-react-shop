@@ -4,9 +4,9 @@ import ProductList from '../components/ProductList.jsx';
 import { getProducts } from '../api/productsApi.js';
 
 const SLIDES = [
-  { src: 'images/cup-steam.jpg', alt: 'Кофе 4', caption: 'Эстетика' },
-  { src: 'images/kitty.jpg', alt: 'Кофе 5', caption: 'Забыл' },
-  { src: 'images/lodi.jpg', alt: 'Кофе 6', caption: 'Ну я' },
+  { src: '/images/cup-steam.jpg', alt: 'Кофе 4', caption: 'Эстетика' },
+  { src: '/images/kitty.jpg', alt: 'Кофе 5', caption: 'Забыл' },
+  { src: '/images/lodi.jpg', alt: 'Кофе 6', caption: 'Ну я' },
 ];
 
 export default function HomePage() {
@@ -93,8 +93,8 @@ export default function HomePage() {
       <section className="info-section">
         <div className="info-img-container">
           <picture>
-            <source media="(max-width: 767px)" srcSet="images/oioi(1).jpg" />
-            <img src="images/oioi.jpg" alt="Наш кофе" className="info-img" />
+            <source media="(max-width: 767px)" srcSet="/images/oioi(1).jpg" />
+            <img src="/images/oioi.jpg" alt="Наш кофе" className="info-img" />
           </picture>
         </div>
         <div className="info-content">
